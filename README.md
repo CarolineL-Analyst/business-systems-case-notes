@@ -22,7 +22,15 @@ A sales order had been raised against the wrong customer, and by the time it was
 
 The correction could not be an in-place edit. Each step of the reversal-and-reissue repairs a different layer of state — financial, commercial, revenue and cost attribution, audit linkage — and the parts certificate issued against the original order has to be cancelled and reissued as well.
 
-## Frameworks
+### [Correcting Late Manufacturing Cost Postings: Beyond the P&L Adjustment](case_late_manufacturing_cost_posting.md)
+
+**Focus:** Manufacturing costing, period cut-off, account selection, financial reconciliation
+
+A manufactured part was sold before its cost had been established, and the late costing posted Cost of Sales to the wrong period.
+
+Rather than starting from the available correction mechanism, the case reconstructs the expected cost flow and derives the correction from the difference between expected and actual states — including why the offsetting account should follow the underlying financial movements, not simply balance the journal.
+
+## Tools & Checklists
 
 ### [Integration Scoping Checklist — The Semantic Layer](integration_scoping_checklist.md)
 
@@ -32,7 +40,6 @@ The questions that have to be answered before an integration can be reliably sco
 
 Future cases will cover areas such as:
 
-- inventory valuation and cost attribution,
 - finance and operations timing differences,
 - document and data semantics,
 - process ownership and control design.
